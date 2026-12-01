@@ -56,3 +56,18 @@ Simply joining the two is engineering, not novelty. The novelty is in **how they
 
 ## Practical note
 Start from the **AutoRG-Brain code**, which is complete with checkpoints. Add a retrieval module in PIPA's style (FAISS + text and visual retrievers; small, since PIPA's retrievers are linear layers). Then add the two novelties. This avoids depending on PIPA's incomplete repository.
+
+## Third paper on the same dataset: UniBrain (MICCAI 2026)
+**UniBrain: Unified Multimodal Model for Brain MRI Imputation and Understanding** (Song et al., Imperial College; arXiv 2606.16484; MICCAI 2026 per the repo).
+- **Same dataset:** RadGenome-Brain MRI, official split (train 2,382 / val 338 / test 688). 6 modalities: T1, T2, FLAIR, DWI, ADC, T1ce.
+- **Code and model:** github.com/zhiyuns/UniBrain, with weights at huggingface.co/Astrostellar/UniBrain. **Preprocessed 2D slices of RadGenome-Brain:** huggingface.co/datasets/Astrostellar/RadGenome-Brain_MRI_parquet. This version is likely small; check its size.
+- **Idea:** a BAGEL-14B unified model. When MRI sequences are missing, it **synthesises (imputes) them**, then writes findings and a diagnosis from the synthetic images.
+- **Limitations useful to us:**
+  1. Findings are written from **synthetic images**, so an imputed lesion that is not real becomes a report finding ("imputation-induced hallucination"). It never abstains.
+  2. **No hallucination metric.** It reports only Top-1 diagnosis accuracy, ROUGE-1 and RaTEScore.
+  3. **2D slices only.** 3D size and volume descriptions are rewritten for 2D. The authors list 2D→3D as future work.
+  4. **Heavy:** 14B model, 8×A100 for training, more than 32 GB GPU memory for inference (stated by the authors).
+  5. No radiologist evaluation (stated as future work). **No comparison with AutoRG-Brain or PIPA**, although they use the same dataset.
+- **Role in our plan:** it is the main baseline for **Novelty 2** (missing sequences). UniBrain *imputes and trusts* the synthetic images. We *verify, or abstain*: a finding that depends on a missing or synthetic sequence is kept only if real evidence supports it, otherwise it is marked "not assessable".
+
+**Three papers, same dataset, three ideas:** AutoRG-Brain = grounding, PIPA = retrieval, UniBrain = imputation for missing sequences. Our work: **they verify each other, and the model abstains when they can't.**
