@@ -1,0 +1,187 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1800' height='1040' viewBox='0 0 1800 1040'>
+<defs><marker id='ah' markerUnits='userSpaceOnUse' markerWidth='18' markerHeight='18' refX='16' refY='9' orient='auto'><path d='M0,0 L18,9 L0,18 z' fill='context-stroke'/></marker></defs>
+<rect width='1800' height='1040' fill='#F7F6F2'/>
+<text x='40' y='58' font-family='Arial, Helvetica, sans-serif' font-size='34' fill='#14213D' font-weight='bold' text-anchor='start'>How GCD works (Grounded Counterfactual Decoding — proposed method)</text>
+<text x='40' y='94' font-family='Arial, Helvetica, sans-serif' font-size='22' fill='#3F4A5C' font-weight='normal' text-anchor='start'>Training-free and annotation-free: no weights changed, no mask or box. GCD acts only at answer time (testing / inference).</text>
+<rect x='30' y='120' width='360' height='760' rx='20' fill='#FFFFFF' stroke='#C9D3D8' stroke-width='2'/>
+<text x='54' y='164' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>INPUTS</text>
+<rect x='410' y='120' width='600' height='760' rx='20' fill='#FFFFFF' stroke='#C9D3D8' stroke-width='2'/>
+<text x='434' y='164' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>STEP 1 · GATE, THEN GROUND (per phrase)</text>
+<rect x='1030' y='120' width='740' height='760' rx='20' fill='#FFFFFF' stroke='#C9D3D8' stroke-width='2'/>
+<text x='1054' y='164' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>STEP 2 · TEST THE REGION, THEN CORRECT</text>
+<text x='54' y='210' font-family='Arial, Helvetica, sans-serif' font-size='22' fill='#14213D' font-weight='bold' text-anchor='start'>2D medical image</text>
+<rect x='70' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='230' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='70' y='278' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='278' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='278' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='278' width='48' height='48' fill='#5E6878' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='278' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='278' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='70' y='326' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='326' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='326' width='48' height='48' fill='#5E6878' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='326' width='48' height='48' fill='#2E3644' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='326' width='48' height='48' fill='#5E6878' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='326' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='70' y='374' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='374' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='374' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='374' width='48' height='48' fill='#5E6878' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='374' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='374' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='70' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='422' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='70' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='118' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='166' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='214' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='262' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='310' y='470' width='48' height='48' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<text x='54' y='560' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>CT / MRI / X-ray / PubMed figure</text>
+<rect x='54' y='590' width='312' height='80' rx='14' fill='#E3F1F0' stroke='#0E6E6D' stroke-width='2'/>
+<text x='72' y='624' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>No mask, no box,</text>
+<text x='72' y='652' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>no extra model needed</text>
+<rect x='54' y='690' width='312' height='104' rx='14' fill='#EAF0F1' stroke='#C9D3D8' stroke-width='2'/>
+<text x='72' y='724' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>Question</text>
+<text x='72' y='756' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#14213D' font-weight='normal' text-anchor='start'>“Is there a lesion</text>
+<text x='72' y='784' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#14213D' font-weight='normal' text-anchor='start'> in the liver?”</text>
+<line x1='392' y1='237' x2='434' y2='237' stroke='#14213D' stroke-width='3' marker-end='url(#ah)'/>
+<rect x='438' y='196' width='548' height='82' rx='12' fill='#FBFBF8' stroke='#C9D3D8' stroke-width='2'/>
+<text x='456' y='230' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#14213D' font-weight='bold' text-anchor='start'>Next word: normal forward pass</text>
+<text x='456' y='260' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>logits ℓ(y | image) and uncertainty H_t</text>
+<line x1='712' y1='278' x2='712' y2='304' stroke='#14213D' stroke-width='3' marker-end='url(#ah)'/>
+<polygon points='712,306 960,366 712,426 464,366' fill='#FFF6EE' stroke='#C2571A' stroke-width='3'/>
+<text x='712' y='358' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='bold' text-anchor='middle'>Gate: H_t > τ AND a medical</text>
+<text x='712' y='384' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='bold' text-anchor='middle'>word (finding / location / size)?</text>
+<text x='440' y='452' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>no → keep the normal word</text>
+<text x='440' y='476' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>(most words: no extra cost)</text>
+<line x1='712' y1='426' x2='712' y2='500' stroke='#0E6E6D' stroke-width='3' marker-end='url(#ah)'/>
+<text x='726' y='470' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>yes</text>
+<rect x='438' y='504' width='548' height='86' rx='12' fill='#E3F1F0' stroke='#0E6E6D' stroke-width='2'/>
+<text x='456' y='538' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#14213D' font-weight='bold' text-anchor='start'>Ground the CURRENT phrase</text>
+<text x='456' y='568' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>VGA-style map g_t, re-computed per phrase</text>
+<rect x='452' y='618' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='618' width='34' height='34' fill='#F2E5D8' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='618' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='618' width='34' height='34' fill='#EEDACA' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='618' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='618' width='34' height='34' fill='#F2E5D8' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='452' y='652' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='652' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='652' width='34' height='34' fill='#E4BDA2' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='652' width='34' height='34' fill='#D89973' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='652' width='34' height='34' fill='#E4BDA2' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='652' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='452' y='686' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='686' width='34' height='34' fill='#EEDACA' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='686' width='34' height='34' fill='#D89973' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='686' width='34' height='34' fill='#C2571A' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='686' width='34' height='34' fill='#D89973' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='686' width='34' height='34' fill='#EEDACA' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='452' y='720' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='720' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='720' width='34' height='34' fill='#E4BDA2' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='720' width='34' height='34' fill='#D89973' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='720' width='34' height='34' fill='#E4BDA2' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='720' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='452' y='754' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='754' width='34' height='34' fill='#F2E5D8' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='754' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='754' width='34' height='34' fill='#EEDACA' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='754' width='34' height='34' fill='#F0DFD1' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='754' width='34' height='34' fill='#F2E5D8' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='452' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='486' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='520' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='554' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='588' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<rect x='622' y='788' width='34' height='34' fill='#F2E5D9' stroke='#FFFFFF' stroke-width='2'/>
+<text x='676' y='650' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>Map g_t: where the</text>
+<text x='676' y='676' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>phrase “lesion in the</text>
+<text x='676' y='702' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#3F4A5C' font-weight='normal' text-anchor='start'>liver” comes from</text>
+<text x='676' y='740' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#0E6E6D' font-weight='bold' text-anchor='start'>Self-derived,</text>
+<text x='676' y='766' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#0E6E6D' font-weight='bold' text-anchor='start'>not trusted yet</text>
+<polyline points='868,800 1040,800 1040,330' fill='none' stroke='#C2571A' stroke-width='3'/>
+<line x1='1040' y1='330' x2='1054' y2='330' stroke='#C2571A' stroke-width='3' marker-end='url(#ah)'/>
+<text x='676' y='806' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#C2571A' font-weight='bold' text-anchor='start'>map g_t →</text>
+<rect x='1058' y='196' width='330' height='270' rx='12' fill='#FBFBF8' stroke='#C9D3D8' stroke-width='2'/>
+<text x='1076' y='232' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>Hide top-k% grounded</text>
+<text x='1076' y='258' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>patches → image v̄_t</text>
+<rect x='1110' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1194' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1222' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1250' y='280' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1110' y='308' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='308' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='308' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1194' y='308' width='28' height='28' fill='#F7F6F2' stroke='#C2571A' stroke-width='2'/>
+<rect x='1222' y='308' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1250' y='308' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1110' y='336' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='336' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='336' width='28' height='28' fill='#F7F6F2' stroke='#C2571A' stroke-width='2'/>
+<rect x='1194' y='336' width='28' height='28' fill='#F7F6F2' stroke='#C2571A' stroke-width='2'/>
+<rect x='1222' y='336' width='28' height='28' fill='#F7F6F2' stroke='#C2571A' stroke-width='2'/>
+<rect x='1250' y='336' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1110' y='364' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='364' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='364' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1194' y='364' width='28' height='28' fill='#F7F6F2' stroke='#C2571A' stroke-width='2'/>
+<rect x='1222' y='364' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1250' y='364' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1110' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1194' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1222' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1250' y='392' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1110' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1138' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1166' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1194' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1222' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<rect x='1250' y='420' width='28' height='28' fill='#8A94A3' stroke='#F7F6F2' stroke-width='2'/>
+<text x='1300' y='330' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#C2571A' font-weight='bold' text-anchor='start'>hidden</text>
+<text x='1300' y='354' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#C2571A' font-weight='bold' text-anchor='start'>region</text>
+<rect x='1408' y='196' width='340' height='270' rx='12' fill='#FBFBF8' stroke='#C9D3D8' stroke-width='2'/>
+<text x='1426' y='232' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>Second pass on v̄_t</text>
+<text x='1426' y='262' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>(only for gated words)</text>
+<text x='1426' y='306' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#0E6E6D' font-weight='bold' text-anchor='start'>Evidence score:</text>
+<text x='1426' y='336' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='normal' text-anchor='start'>e(y) = log p(y | image)</text>
+<text x='1426' y='364' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='normal' text-anchor='start'>     − log p(y | v̄_t)</text>
+<text x='1426' y='406' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>How much the word needs</text>
+<text x='1426' y='430' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>the grounded region</text>
+<line x1='1388' y1='330' x2='1404' y2='330' stroke='#14213D' stroke-width='3' marker-end='url(#ah)'/>
+<rect x='1058' y='490' width='330' height='120' rx='12' fill='#E3F1F0' stroke='#0E6E6D' stroke-width='2'/>
+<text x='1076' y='524' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>e(y) high → real evidence</text>
+<text x='1076' y='556' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>boost the word; attention</text>
+<text x='1076' y='580' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>boost ∝ confidence c_t</text>
+<rect x='1408' y='490' width='340' height='120' rx='12' fill='#FFF6EE' stroke='#C2571A' stroke-width='2'/>
+<text x='1426' y='524' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>e(y) ≈ 0 → language habit</text>
+<text x='1426' y='556' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>likely hallucination:</text>
+<text x='1426' y='580' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>push the word down</text>
+<line x1='1222' y1='466' x2='1222' y2='486' stroke='#0E6E6D' stroke-width='3' marker-end='url(#ah)'/>
+<line x1='1578' y1='466' x2='1578' y2='486' stroke='#C2571A' stroke-width='3' marker-end='url(#ah)'/>
+<rect x='1058' y='632' width='690' height='70' rx='12' fill='#14213D' stroke='#14213D' stroke-width='0'/>
+<text x='1080' y='676' font-family='Arial, Helvetica, sans-serif' font-size='22' fill='#F7F6F2' font-weight='bold' text-anchor='start'>score(y) = ℓ(y | image) + α·σ(H_t − τ) · e(y)</text>
+<line x1='1403' y1='702' x2='1403' y2='722' stroke='#0E6E6D' stroke-width='3' marker-end='url(#ah)'/>
+<rect x='1058' y='726' width='690' height='80' rx='12' fill='#EAF0F1' stroke='#0E6E6D' stroke-width='2'/>
+<text x='1076' y='758' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#0E6E6D' font-weight='bold' text-anchor='start'>Answer, word by word (each finding checked):</text>
+<text x='1076' y='788' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='normal' text-anchor='start'>“Yes, there is a hypodense lesion in the right liver lobe.”</text>
+<text x='1058' y='840' font-family='Arial, Helvetica, sans-serif' font-size='17' fill='#3F4A5C' font-weight='normal' text-anchor='start'>Correct “no abnormality” answers are not penalised: only a grounded region is hidden.</text>
+<rect x='30' y='900' width='1740' height='116' rx='16' fill='#14213D' stroke='#14213D' stroke-width='0'/>
+<text x='56' y='940' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#7FD1CF' font-weight='bold' text-anchor='start'>Key facts</text>
+<text x='56' y='974' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#F7F6F2' font-weight='normal' text-anchor='start'>No training · no mask or box (works on every question) · second pass only for uncertain medical words · any VLM (LLaVA-Med, Phi-3.5V, Qwen2.5-VL)</text>
+<text x='56' y='1004' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F2B27A' font-weight='bold' text-anchor='start'>Fixes VGA: grounding is TESTED, not trusted · Fixes ARCD: no annotation needed, no two branches at every step</text>
+</svg>
