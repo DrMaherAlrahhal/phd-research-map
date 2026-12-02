@@ -50,7 +50,7 @@
 <text x='54' y='570' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#3F4A5C' font-weight='normal' text-anchor='start'>X-ray, CT or MRI slice, ultrasound</text>
 <rect x='54' y='600' width='352' height='86' rx='14' fill='#FFF6EE' stroke='#C2571A' stroke-width='2'/>
 <text x='74' y='634' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#C2571A' font-weight='bold' text-anchor='start'>Anatomical region annotation</text>
-<text x='74' y='664' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='normal' text-anchor='start'>(e.g. lung, liver) — given as input</text>
+<text x='74' y='664' font-family='Arial, Helvetica, sans-serif' font-size='19' fill='#14213D' font-weight='normal' text-anchor='start'>(mask or box, e.g. lung) — given as input</text>
 <rect x='54' y='706' width='352' height='86' rx='14' fill='#EAF0F1' stroke='#C9D3D8' stroke-width='2'/>
 <text x='74' y='740' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#0E6E6D' font-weight='bold' text-anchor='start'>Question</text>
 <text x='74' y='770' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#14213D' font-weight='normal' text-anchor='start'>“Is the left lung abnormal?”</text>
@@ -134,6 +134,6 @@
 <text x='1060' y='800' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#C2571A' font-weight='bold' text-anchor='start'>Exact tier formulas: see paper (arXiv 2512.17189)</text>
 <rect x='30' y='900' width='1740' height='116' rx='16' fill='#14213D' stroke='#14213D' stroke-width='0'/>
 <text x='56' y='940' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#7FD1CF' font-weight='bold' text-anchor='start'>Key facts</text>
-<text x='56' y='974' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F7F6F2' font-weight='normal' text-anchor='start'>No training · weights unchanged · 2D medical images · region-specific instead of global (VCD-style) correction · no public code found</text>
+<text x='56' y='974' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F7F6F2' font-weight='normal' text-anchor='start'>No training · weights unchanged · 2D medical images · region-specific instead of global (VCD-style) correction · code: github.com/ecoxial2007/ARegionCD</text>
 <text x='56' y='1004' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F2B27A' font-weight='bold' text-anchor='start'>Limitations that GCD fixes: needs an external anatomical annotation per image · applied to every word · region not tested</text>
 </svg>
