@@ -25,9 +25,9 @@ Porting needed:
 ### Stage A: general (VGA's home benchmarks)
 | Dataset | Content | Size | Metric |
 |---|---|---|---|
-| **POPE** (MSCOCO; random/popular/adversarial) | 3 × 500 yes/no object questions | uses ≈500 COCO val images | Accuracy, F1, yes-ratio |
-| **CHAIR** | 500 random MSCOCO val2014 images, "describe the image" | ≈0.1 GB (500 images) | CHAIR_S, CHAIR_I, recall, length |
-| **AMBER** | ≈1k images, generative + yes/no | small (≈1 GB, check) | AMBER score, CHAIR, Cover, Hal |
+| **POPE** (MSCOCO, A-OKVQA, GQA × random/popular/adversarial) | each subset 3,000 questions on 500 images; VGA reports the average of the 3 sources | COCO + GQA images | Accuracy, F1 (+ yes-ratio) |
+| **CHAIR** | 500 random MSCOCO images (test) + 500 more for tuning, "describe the image" | ≈0.2 GB | CHAIR_S, CHAIR_I, F1 |
+| **AMBER** | 1,004 images, 14,216 questions (object, attribute, relation) | small | CHAIR, Cover, Hal, Cog, Acc/Prec/Rec/F1, AMBER = (1 − CHAIR + F1)/2 |
 
 ### Stage B: medical (ARCD's home benchmarks + hallucination benchmarks)
 | Dataset | Content | Size | Metric | Access |
@@ -46,6 +46,7 @@ Porting needed:
 |---|---|---|
 | Greedy decoding | — | Lower bound |
 | VCD (CVPR 2024) | — | Classic contrastive decoding |
+| PAI / PAI_CD, VAF (ClearSight), TARAC | — | **VGA's own baselines** (attention-based); include at least PAI for a like-for-like Stage A table |
 | **VGA** (CVPR 2026) | — | Base paper 1 |
 | **ARCD + ground-truth mask** | SLAKE / COCO masks or boxes | Base paper 2, **oracle upper bound** |
 | **ARCD + predicted mask** (MedSAM / box detector) | Segmentation model | Base paper 2, **realistic** |

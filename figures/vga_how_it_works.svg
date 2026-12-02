@@ -114,8 +114,8 @@
 <text x='862' y='600' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>Several objects: max of maps</text>
 <text x='862' y='626' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='start'>No object: entropy of top-10</text>
 <rect x='478' y='680' width='590' height='100' rx='12' fill='#FFF6EE' stroke='#C2571A' stroke-width='2'/>
-<text x='498' y='716' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>Computed ONCE before the answer starts,</text>
-<text x='498' y='748' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='normal' text-anchor='start'>then reused unchanged for every generated word</text>
+<text x='498' y='716' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='bold' text-anchor='start'>Computed ONCE from the first pass; for captions,</text>
+<text x='498' y='748' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#14213D' font-weight='normal' text-anchor='start'>described regions are suppressed (PVG), never re-checked</text>
 <text x='1140' y='214' font-family='Arial, Helvetica, sans-serif' font-size='22' fill='#14213D' font-weight='bold' text-anchor='start'>LLM layers</text>
 <rect x='1140' y='236' width='200' height='36' rx='8' fill='#F2F3F5' stroke='#C9D3D8' stroke-width='1'/>
 <text x='1240' y='261' font-family='Arial, Helvetica, sans-serif' font-size='18' fill='#3F4A5C' font-weight='normal' text-anchor='middle'>layer 0</text>
@@ -163,6 +163,6 @@
 <line x1='1570' y1='670' x2='1570' y2='696' stroke='#0E6E6D' stroke-width='3' marker-end='url(#ah)'/>
 <rect x='30' y='900' width='1740' height='116' rx='16' fill='#14213D' stroke='#14213D' stroke-width='0'/>
 <text x='56' y='940' font-family='Arial, Helvetica, sans-serif' font-size='21' fill='#7FD1CF' font-weight='bold' text-anchor='start'>Key facts</text>
-<text x='56' y='974' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F7F6F2' font-weight='normal' text-anchor='start'>No training · weights unchanged · 2D natural images (CHAIR / POPE / AMBER on MSCOCO-style photos) · ≈4% extra time</text>
-<text x='56' y='1004' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F2B27A' font-weight='bold' text-anchor='start'>Limitations that GCD fixes: map never checked · computed once (static) · same strength for every word</text>
+<text x='56' y='974' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F7F6F2' font-weight='normal' text-anchor='start'>No training · weights unchanged · POPE (COCO, A-OKVQA, GQA) · CHAIR (500 COCO) · AMBER (1,004 images) · +4.4% TTFT</text>
+<text x='56' y='1004' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='#F2B27A' font-weight='bold' text-anchor='start'>Limitations that GCD fixes: grounding never checked (fails when the map is wrong, Sec. 5.4) · same strength for every word · natural images only</text>
 </svg>
